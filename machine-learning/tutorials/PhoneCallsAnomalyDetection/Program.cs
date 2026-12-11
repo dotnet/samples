@@ -62,7 +62,7 @@ namespace PhoneCallsAnomalyDetection
             var options = new SrCnnEntireAnomalyDetectorOptions()
             {
                 Threshold = 0.3,
-                Sensitivity = 64.0,
+                Sensitivity = 87.0,
                 DetectMode = SrCnnDetectMode.AnomalyAndMargin,
                 Period = period,
             };
@@ -85,7 +85,7 @@ namespace PhoneCallsAnomalyDetection
             // </SnippetCreateEnumerableForResult>
 
             // <SnippetDisplayHeader>
-            Console.WriteLine("Index\tAnomaly\tExpectedValue\tUpperBoundary\tLowerBoundary");
+            Console.WriteLine("Index,Anomaly,ExpectedValue,UpperBoundary,LowerBoundary");
             // </SnippetDisplayHeader>
 
             // <SnippetDisplayAnomalyDetectionResults>
